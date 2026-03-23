@@ -25,3 +25,7 @@ This confirmed that the container was running correctly.
 - Docker simplifies environment setup
 - Applications run consistently across environments
 - Containers can be started and stopped instantly
+
+## Why this matters
+
+This experience helped me understand how Docker simplifies application deployment and enables consistent environments.
