@@ -29,15 +29,32 @@ This confirmed that the container was running correctly.
 ## Why this matters
 
 This experience helped me understand how Docker simplifies application deployment and enables consistent environments.
+
+## Build My Own Image
+
+I also created a simple HTML file and packaged it into my own Docker image using a Dockerfile.
+
 ## Build My Own Image
 
 I also created a simple HTML file and packaged it into my own Docker image using a Dockerfile.
 
 ### Files
-- `index.html`
-- `Dockerfile`
+- index.html
+- Dockerfile
 
 ### Dockerfile
 ```dockerfile
 FROM nginx
 COPY index.html /usr/share/nginx/html/index.html
+
+##Commands
+docker build -t my-nginx .
+docker run -p 8080:80 my-nginx
+
+##Result
+
+I successfully served my own HTML content through a Docker container at:
+http://localhost:8080
+
+This helped me understand not only how to run an existing image, but also how to build and run my own image.
+
