@@ -23,5 +23,5 @@ This confirmed that the container was running correctly.
 ## Key Takeaways
 
 - Docker simplifies environment setup
-- Applications can run consistently across environments
+- Applications run consistently across environments
 - Containers can be started and stopped instantly
