@@ -58,3 +58,6 @@ http://localhost:8080
 
 This helped me understand not only how to run an existing image, but also how to build and run my own image.
 
+## Why this matters
+
+This experience helped me understand how Docker simplifies application deployment and ensures consistency across environments.
