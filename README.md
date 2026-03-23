@@ -29,3 +29,15 @@ This confirmed that the container was running correctly.
 ## Why this matters
 
 This experience helped me understand how Docker simplifies application deployment and enables consistent environments.
+## Build My Own Image
+
+I also created a simple HTML file and packaged it into my own Docker image using a Dockerfile.
+
+### Files
+- `index.html`
+- `Dockerfile`
+
+### Dockerfile
+```dockerfile
+FROM nginx
+COPY index.html /usr/share/nginx/html/index.html
